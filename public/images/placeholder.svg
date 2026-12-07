@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <rect width="800" height="600" fill="#2E2D28"/>
+  <g fill="none" stroke="#5C5A52" stroke-width="2">
+    <path d="M330 420 V260 q70 -70 140 0 V420"/>
+    <path d="M350 420 V270 q50 -50 100 0 V420"/>
+    <path d="M250 440 H550"/>
+  </g>
+  <g transform="rotate(-7 400 300)" fill="none" stroke="#D39F4C" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round">
+    <rect x="220" y="150" width="360" height="300"/>
+  </g>
+</svg>
